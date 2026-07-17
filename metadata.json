@@ -1,0 +1,6 @@
+{
+  "name": "영어 단어 행맨",
+  "description": "알파벳을 선택하여 숨겨진 영어 단어를 맞히는 간단하고 깔끔한 웹게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
